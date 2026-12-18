@@ -109,3 +109,5 @@ Wanjala Ian Mandila SCT212-0162/2023
 Brian Kipkirui SCT212-0057/2023
 Micah Sagero SCT212-0056/2023
 
+
+Prudence — Integration, testing, and documentation (assigned responsibility: combine the solutions, test the programs, check correctness, and format the final assignment).
