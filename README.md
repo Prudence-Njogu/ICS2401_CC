@@ -103,4 +103,9 @@ VERB: am
 
 ## Authors
 
-Add group member names and registration numbers here.
+Eugene Kipkoech SCT212-0477/2023
+John Nyongesa SCT212-0710/2022
+Wanjala Ian Mandila SCT212-0162/2023
+Brian Kipkirui SCT212-0057/2023
+Micah Sagero SCT212-0056/2023
+
